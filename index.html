@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Railway Reservation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Railway Reservation</h1>
+
+        <div class="card">
+            <h2>Login</h2>
+            <input type="text" id="loginUsername" placeholder="Username">
+            <input type="password" id="loginPassword" placeholder="Password">
+            <button onclick="login()">Login</button>
+            <p id="loginMessage"></p>
+        </div>
+
+        <div class="card">
+            <h2>Register Journey</h2>
+            <input type="text" id="fromStation" placeholder="From Station">
+            <input type="text" id="toStation" placeholder="To Station">
+            <input type="date" id="journeyDate" placeholder="Journey Date">
+            <input type="text" id="trainNumber" placeholder="Train Number">
+            <button onclick="registerJourney()">Register</button>
+            <p id="registerMessage"></p>
+        </div>
+
+        <div class="card">
+            <h2>Payment</h2>
+            <input type="text" id="cardNumber" placeholder="Card Number">
+            <input type="text" id="cardName" placeholder="Name on Card">
+            <input type="text" id="expiry" placeholder="Expiry Date">
+            <input type="text" id="cvv" placeholder="CVV">
+            <button onclick="payNow()">Pay Now</button>
+            <p id="paymentMessage"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
